@@ -1,4 +1,4 @@
-[Pimsleur's graduated-interval recall](https://en.wikipedia.org/wiki/Spaced_repetition#Pimsleur.27s_graduated-interval_recall)
+# [Pimsleur's graduated-interval recall](https://en.wikipedia.org/wiki/Spaced_repetition#Pimsleur.27s_graduated-interval_recall)
 
 Intervals:
 * 5 seconds
